@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Matte Liquid Lipstick 4-Color Set — Demo Store</title>
+<link rel="stylesheet" href="../assets/css/reset.css" />
+<link rel="stylesheet" href="../assets/css/tokens.css" />
+<link rel="stylesheet" href="../assets/css/main.css" />
+</head>
+<body>
+<div class="page-shell">
+  <div id="site-header"></div>
+
+  <main class="page-main">
+    <div class="container">
+      <nav class="breadcrumb">
+        <a href="../index.html">Home</a>
+        <span class="sep">›</span>
+        <a id="pdp-crumb-cat-link" href="#"><span id="pdp-crumb-cat"></span></a>
+        <span class="sep">›</span>
+        <span class="current" id="pdp-crumb-title"></span>
+      </nav>
+
+      <section class="pdp-layout">
+        <div class="pdp-gallery">
+          <div class="main-image" id="pdp-main-image"></div>
+          <div class="thumbs" id="pdp-thumbs"></div>
+        </div>
+
+        <div class="pdp-info">
+          <h1 id="pdp-title"></h1>
+          <a class="by-line" href="#" data-action="unavailable">Visit the DemoBrand Store</a>
+          <div class="rating-row" id="pdp-rating"></div>
+          <div class="price-block" id="pdp-price"></div>
+
+          <h3 data-i18n="pdp.bullets_title">About this item</h3>
+          <ul class="bullets" id="pdp-bullets"></ul>
+        </div>
+
+        <aside class="buy-box">
+          <div class="price-lg" id="pdp-buy-price"></div>
+          <div data-i18n="common.free_returns" style="color:var(--text-link);font-size:12px">FREE Returns</div>
+          <div class="stock-in" data-i18n="common.in_stock">In Stock</div>
+          <div class="qty-row">
+            <label for="pdp-qty"><span data-i18n="common.qty">Quantity:</span></label>
+            <select id="pdp-qty">
+              <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+              <option>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
+            </select>
+          </div>
+          <button class="btn btn-cart btn-block" id="pdp-add" data-i18n="common.add_to_cart">Add to Cart</button>
+          <a class="btn btn-buy btn-block" href="#" data-action="unavailable" data-i18n="common.buy_now">Buy Now</a>
+          <button class="btn btn-secondary btn-block" data-action="unavailable" data-i18n="common.add_to_list">Add to List</button>
+        </aside>
+      </section>
+
+      <section class="pdp-reviews" id="reviews">
+        <h2 data-i18n="pdp.reviews_title">Customer reviews</h2>
+        <p style="margin-bottom:14px;font-size:13px;color:var(--text-secondary)">
+          <span id="pdp-reviews-count"></span> <span data-i18n="pdp.review_count">global ratings</span>
+        </p>
+        <div id="pdp-reviews-list"></div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+</div>
+
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/cart.js"></script>
+<script src="../assets/js/service-unavailable.js"></script>
+<script src="../assets/js/components.js"></script>
+<script>
+  SE.boot(function () { SE.renderPdpPage("matte-liquid-lipstick-4-color-set"); });
+</script>
+</body>
+</html>

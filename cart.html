@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" data-root="./">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Shopping Cart — Demo Store</title>
+<link rel="stylesheet" href="assets/css/reset.css" />
+<link rel="stylesheet" href="assets/css/tokens.css" />
+<link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
+<div class="page-shell">
+  <div id="site-header"></div>
+
+  <main class="page-main">
+    <div class="container">
+      <div id="cart-empty" class="cart-empty" hidden>
+        <h2 data-i18n="cart.empty.title">Your Demo Store cart is empty</h2>
+        <p data-i18n="cart.empty.desc">Browse our deals on the home page.</p>
+        <p><a href="index.html" data-i18n="common.continue_shopping">Continue shopping</a></p>
+      </div>
+
+      <div id="cart-layout" class="cart-layout">
+        <div class="cart-list">
+          <h1 data-i18n="cart.title">Shopping Cart</h1>
+          <div id="cart-items"></div>
+        </div>
+        <aside class="cart-summary">
+          <div class="subtotal">
+            <span data-i18n="common.subtotal">Subtotal</span>
+            (<span id="cart-item-count">0</span>):
+            <strong id="cart-subtotal" style="color:var(--text-primary)"></strong>
+          </div>
+          <a class="btn btn-cart btn-block" href="#" data-action="unavailable" data-i18n="common.checkout">Proceed to checkout</a>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+</div>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/service-unavailable.js"></script>
+<script src="assets/js/components.js"></script>
+<script>
+  SE.boot(function () { SE.renderCartPage(); });
+  window.addEventListener("cartchange", function () { SE.renderCartPage(); });
+</script>
+</body>
+</html>

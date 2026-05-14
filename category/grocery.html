@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Grocery — Demo Store</title>
+<link rel="stylesheet" href="../assets/css/reset.css" />
+<link rel="stylesheet" href="../assets/css/tokens.css" />
+<link rel="stylesheet" href="../assets/css/main.css" />
+</head>
+<body>
+<div class="page-shell">
+  <div id="site-header"></div>
+
+  <main class="page-main">
+    <div class="container">
+      <nav class="breadcrumb">
+        <a href="../index.html">Home</a>
+        <span class="sep">›</span>
+        <span class="current" id="cat-crumb">Grocery</span>
+      </nav>
+
+      <div class="category-layout">
+        <aside class="facet-rail">
+          <div class="facet-group">
+            <h4 data-i18n="category.brand">Brand</h4>
+            <ul>
+              <li><label><input type="checkbox" disabled /> DemoBrand</label></li>
+              <li><label><input type="checkbox" disabled /> StoreLine</label></li>
+              <li><label><input type="checkbox" disabled /> Everyday</label></li>
+              <li><label><input type="checkbox" disabled /> Apex</label></li>
+            </ul>
+          </div>
+          <div class="facet-group">
+            <h4 data-i18n="category.reviews">Customer Reviews</h4>
+            <ul>
+              <li><a href="#" data-action="unavailable">4 stars &amp; up</a></li>
+              <li><a href="#" data-action="unavailable">3 stars &amp; up</a></li>
+            </ul>
+          </div>
+          <div class="facet-group">
+            <h4 data-i18n="category.price">Price</h4>
+            <ul>
+              <li><a href="#" data-action="unavailable">Under $25</a></li>
+              <li><a href="#" data-action="unavailable">$25 to $50</a></li>
+              <li><a href="#" data-action="unavailable">$50 to $100</a></li>
+              <li><a href="#" data-action="unavailable">$100 to $200</a></li>
+              <li><a href="#" data-action="unavailable">$200 &amp; above</a></li>
+            </ul>
+          </div>
+          <div class="facet-group">
+            <h4 data-i18n="category.deals">Deals &amp; Discounts</h4>
+            <ul>
+              <li><label><input type="checkbox" disabled /> All discounts</label></li>
+              <li><label><input type="checkbox" disabled /> Today's Deals</label></li>
+            </ul>
+          </div>
+        </aside>
+
+        <section class="category-main">
+          <div class="category-header">
+            <div>
+              <h1 id="cat-title">Grocery</h1>
+              <div id="cat-summary" class="search-summary" style="border-bottom:0;padding-top:4px"></div>
+            </div>
+            <div class="sort-row">
+              <label for="cat-sort" data-i18n="category.sort.label">Sort by:</label>
+              <select id="cat-sort">
+                <option value="featured" data-i18n="category.sort.featured">Featured</option>
+                <option value="price_asc" data-i18n="category.sort.price_asc">Price: Low to High</option>
+                <option value="price_desc" data-i18n="category.sort.price_desc">Price: High to Low</option>
+                <option value="rating" data-i18n="category.sort.rating">Avg. Customer Review</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="cat-grid"></div>
+
+          <nav class="pagination" aria-label="pagination">
+            <span class="current">1</span>
+            <a href="#" data-action="unavailable">2</a>
+            <a href="#" data-action="unavailable">Next ›</a>
+          </nav>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+</div>
+
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/cart.js"></script>
+<script src="../assets/js/service-unavailable.js"></script>
+<script src="../assets/js/components.js"></script>
+<script>
+  SE.boot(function () { SE.renderCategoryPage("grocery"); });
+</script>
+</body>
+</html>

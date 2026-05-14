@@ -1,0 +1,4974 @@
+{
+  "categories": [
+    {
+      "id": "electronics",
+      "en": "Electronics",
+      "zh": "电子产品"
+    },
+    {
+      "id": "home-kitchen",
+      "en": "Home & Kitchen",
+      "zh": "家居厨房"
+    },
+    {
+      "id": "fashion",
+      "en": "Fashion",
+      "zh": "服饰"
+    },
+    {
+      "id": "books",
+      "en": "Books",
+      "zh": "图书"
+    },
+    {
+      "id": "toys-games",
+      "en": "Toys & Games",
+      "zh": "玩具游戏"
+    },
+    {
+      "id": "beauty",
+      "en": "Beauty",
+      "zh": "美妆个护"
+    },
+    {
+      "id": "sports-outdoors",
+      "en": "Sports & Outdoors",
+      "zh": "运动户外"
+    },
+    {
+      "id": "grocery",
+      "en": "Grocery",
+      "zh": "食品杂货"
+    }
+  ],
+  "products": [
+    {
+      "id": "sku-001",
+      "slug": "wireless-bluetooth-headphones-pro",
+      "category": "electronics",
+      "title": {
+        "en": "Wireless Bluetooth Headphones Pro",
+        "zh": "无线蓝牙耳机 Pro"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 79.99,
+      "currency": "USD",
+      "rating": 4.5,
+      "reviews": 12840,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/wireless-bluetooth-headphones-pro.jpg"
+    },
+    {
+      "id": "sku-002",
+      "slug": "4k-ultra-hd-smart-tv-55-inch",
+      "category": "electronics",
+      "title": {
+        "en": "4K Ultra HD Smart TV 55-inch",
+        "zh": "55 英寸 4K 超高清智能电视"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 449,
+      "currency": "USD",
+      "rating": 4.6,
+      "reviews": 8412,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/4k-ultra-hd-smart-tv-55-inch.jpg"
+    },
+    {
+      "id": "sku-003",
+      "slug": "mirrorless-digital-camera-kit",
+      "category": "electronics",
+      "title": {
+        "en": "Mirrorless Digital Camera Kit",
+        "zh": "无反光镜数码相机套装"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 899,
+      "currency": "USD",
+      "rating": 4.7,
+      "reviews": 2105,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/mirrorless-digital-camera-kit.jpg"
+    },
+    {
+      "id": "sku-004",
+      "slug": "portable-ssd-1tb-usb-c",
+      "category": "electronics",
+      "title": {
+        "en": "Portable SSD 1TB USB-C",
+        "zh": "便携式固态硬盘 1TB USB-C"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 119.99,
+      "currency": "USD",
+      "rating": 4.8,
+      "reviews": 33012,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/portable-ssd-1tb-usb-c.jpg"
+    },
+    {
+      "id": "sku-005",
+      "slug": "wireless-mechanical-keyboard",
+      "category": "electronics",
+      "title": {
+        "en": "Wireless Mechanical Keyboard",
+        "zh": "无线机械键盘"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 89.5,
+      "currency": "USD",
+      "rating": 4.4,
+      "reviews": 5621,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/wireless-mechanical-keyboard.jpg"
+    },
+    {
+      "id": "sku-006",
+      "slug": "smartphone-256gb-unlocked",
+      "category": "electronics",
+      "title": {
+        "en": "Smartphone 256GB Unlocked",
+        "zh": "智能手机 256GB 解锁版"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 699,
+      "currency": "USD",
+      "rating": 4.5,
+      "reviews": 17220,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/smartphone-256gb-unlocked.jpg"
+    },
+    {
+      "id": "sku-007",
+      "slug": "tablet-11-inch-wi-fi",
+      "category": "electronics",
+      "title": {
+        "en": "Tablet 11-inch Wi-Fi",
+        "zh": "11 英寸 Wi-Fi 平板电脑"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 329,
+      "currency": "USD",
+      "rating": 4.4,
+      "reviews": 9301,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/tablet-11-inch-wi-fi.jpg"
+    },
+    {
+      "id": "sku-008",
+      "slug": "smart-watch-gps-fitness-tracker",
+      "category": "electronics",
+      "title": {
+        "en": "Smart Watch GPS Fitness Tracker",
+        "zh": "智能手表 GPS 健身追踪器"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 159,
+      "currency": "USD",
+      "rating": 4.3,
+      "reviews": 14802,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/smart-watch-gps-fitness-tracker.jpg"
+    },
+    {
+      "id": "sku-009",
+      "slug": "stainless-steel-cookware-set-10-piece",
+      "category": "home-kitchen",
+      "title": {
+        "en": "Stainless Steel Cookware Set 10-Piece",
+        "zh": "不锈钢厨具套装 10 件套"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 159.99,
+      "currency": "USD",
+      "rating": 4.6,
+      "reviews": 5121,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/stainless-steel-cookware-set-10-piece.jpg"
+    },
+    {
+      "id": "sku-010",
+      "slug": "espresso-machine-with-milk-frother",
+      "category": "home-kitchen",
+      "title": {
+        "en": "Espresso Machine with Milk Frother",
+        "zh": "意式浓缩咖啡机带奶泡器"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 249,
+      "currency": "USD",
+      "rating": 4.5,
+      "reviews": 2834,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/espresso-machine-with-milk-frother.jpg"
+    },
+    {
+      "id": "sku-011",
+      "slug": "memory-foam-pillow-queen-2-pack",
+      "category": "home-kitchen",
+      "title": {
+        "en": "Memory Foam Pillow Queen 2-Pack",
+        "zh": "记忆棉枕头 大号 2 件装"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 39.99,
+      "currency": "USD",
+      "rating": 4.4,
+      "reviews": 12120,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/memory-foam-pillow-queen-2-pack.jpg"
+    },
+    {
+      "id": "sku-012",
+      "slug": "air-purifier-with-hepa-filter",
+      "category": "home-kitchen",
+      "title": {
+        "en": "Air Purifier with HEPA Filter",
+        "zh": "HEPA 空气净化器"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 189,
+      "currency": "USD",
+      "rating": 4.7,
+      "reviews": 8721,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/air-purifier-with-hepa-filter.jpg"
+    },
+    {
+      "id": "sku-013",
+      "slug": "robot-vacuum-cleaner-mapping",
+      "category": "home-kitchen",
+      "title": {
+        "en": "Robot Vacuum Cleaner Mapping",
+        "zh": "扫地机器人智能建图"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 299,
+      "currency": "USD",
+      "rating": 4.5,
+      "reviews": 13044,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/robot-vacuum-cleaner-mapping.jpg"
+    },
+    {
+      "id": "sku-014",
+      "slug": "cordless-stick-vacuum-lightweight",
+      "category": "home-kitchen",
+      "title": {
+        "en": "Cordless Stick Vacuum Lightweight",
+        "zh": "无线轻便立式吸尘器"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 179,
+      "currency": "USD",
+      "rating": 4.4,
+      "reviews": 6620,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/cordless-stick-vacuum-lightweight.jpg"
+    },
+    {
+      "id": "sku-015",
+      "slug": "cotton-bed-sheet-set-4-piece",
+      "category": "home-kitchen",
+      "title": {
+        "en": "Cotton Bed Sheet Set 4-Piece",
+        "zh": "纯棉床品四件套"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 49.99,
+      "currency": "USD",
+      "rating": 4.5,
+      "reviews": 21052,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/cotton-bed-sheet-set-4-piece.jpg"
+    },
+    {
+      "id": "sku-016",
+      "slug": "glass-food-storage-container-set",
+      "category": "home-kitchen",
+      "title": {
+        "en": "Glass Food Storage Container Set",
+        "zh": "玻璃食品保鲜盒套装"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 34.5,
+      "currency": "USD",
+      "rating": 4.6,
+      "reviews": 9810,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/glass-food-storage-container-set.jpg"
+    },
+    {
+      "id": "sku-017",
+      "slug": "mens-classic-slim-fit-oxford-shirt",
+      "category": "fashion",
+      "title": {
+        "en": "Men's Classic Slim Fit Oxford Shirt",
+        "zh": "男士经典修身牛津衬衫"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 29.99,
+      "currency": "USD",
+      "rating": 4.3,
+      "reviews": 8810,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/mens-classic-slim-fit-oxford-shirt.jpg"
+    },
+    {
+      "id": "sku-018",
+      "slug": "womens-lightweight-down-jacket",
+      "category": "fashion",
+      "title": {
+        "en": "Women's Lightweight Down Jacket",
+        "zh": "女士轻量羽绒服"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 89,
+      "currency": "USD",
+      "rating": 4.5,
+      "reviews": 4321,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/womens-lightweight-down-jacket.jpg"
+    },
+    {
+      "id": "sku-019",
+      "slug": "unisex-canvas-sneakers",
+      "category": "fashion",
+      "title": {
+        "en": "Unisex Canvas Sneakers",
+        "zh": "中性帆布运动鞋"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 45,
+      "currency": "USD",
+      "rating": 4.4,
+      "reviews": 18203,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/unisex-canvas-sneakers.jpg"
+    },
+    {
+      "id": "sku-020",
+      "slug": "genuine-leather-wallet-bifold",
+      "category": "fashion",
+      "title": {
+        "en": "Genuine Leather Wallet Bifold",
+        "zh": "真皮双折钱包"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 34.95,
+      "currency": "USD",
+      "rating": 4.6,
+      "reviews": 12001,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/genuine-leather-wallet-bifold.jpg"
+    },
+    {
+      "id": "sku-021",
+      "slug": "polarized-sunglasses-uv400",
+      "category": "fashion",
+      "title": {
+        "en": "Polarized Sunglasses UV400",
+        "zh": "偏光太阳镜 UV400"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 19.99,
+      "currency": "USD",
+      "rating": 4.3,
+      "reviews": 7611,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/polarized-sunglasses-uv400.jpg"
+    },
+    {
+      "id": "sku-022",
+      "slug": "wool-knit-beanie-hat",
+      "category": "fashion",
+      "title": {
+        "en": "Wool Knit Beanie Hat",
+        "zh": "羊毛针织毛线帽"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 14.99,
+      "currency": "USD",
+      "rating": 4.5,
+      "reviews": 4502,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/wool-knit-beanie-hat.jpg"
+    },
+    {
+      "id": "sku-023",
+      "slug": "leather-belt-reversible-125-inch",
+      "category": "fashion",
+      "title": {
+        "en": "Leather Belt Reversible 1.25-inch",
+        "zh": "真皮腰带 双面可用"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 22.5,
+      "currency": "USD",
+      "rating": 4.4,
+      "reviews": 3290,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/leather-belt-reversible-125-inch.jpg"
+    },
+    {
+      "id": "sku-024",
+      "slug": "athletic-performance-backpack",
+      "category": "fashion",
+      "title": {
+        "en": "Athletic Performance Backpack",
+        "zh": "运动机能双肩包"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 39.99,
+      "currency": "USD",
+      "rating": 4.5,
+      "reviews": 6710,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/athletic-performance-backpack.jpg"
+    },
+    {
+      "id": "sku-025",
+      "slug": "the-pragmatic-programmer-anniversary-edition",
+      "category": "books",
+      "title": {
+        "en": "The Pragmatic Programmer Anniversary Edition",
+        "zh": "程序员修炼之道 周年纪念版"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 28.99,
+      "currency": "USD",
+      "rating": 4.8,
+      "reviews": 9203,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/the-pragmatic-programmer-anniversary-edition.jpg"
+    },
+    {
+      "id": "sku-026",
+      "slug": "atomic-habits-by-james-clear",
+      "category": "books",
+      "title": {
+        "en": "Atomic Habits by James Clear",
+        "zh": "原子习惯 James Clear 著"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 15.49,
+      "currency": "USD",
+      "rating": 4.8,
+      "reviews": 88012,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/atomic-habits-by-james-clear.jpg"
+    },
+    {
+      "id": "sku-027",
+      "slug": "designing-data-intensive-applications",
+      "category": "books",
+      "title": {
+        "en": "Designing Data-Intensive Applications",
+        "zh": "设计数据密集型应用"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 39.5,
+      "currency": "USD",
+      "rating": 4.7,
+      "reviews": 6810,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/designing-data-intensive-applications.jpg"
+    },
+    {
+      "id": "sku-028",
+      "slug": "the-lean-startup-paperback",
+      "category": "books",
+      "title": {
+        "en": "The Lean Startup Paperback",
+        "zh": "精益创业 平装版"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 12.99,
+      "currency": "USD",
+      "rating": 4.6,
+      "reviews": 30210,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/the-lean-startup-paperback.jpg"
+    },
+    {
+      "id": "sku-029",
+      "slug": "sapiens-a-brief-history-of-humankind",
+      "category": "books",
+      "title": {
+        "en": "Sapiens A Brief History of Humankind",
+        "zh": "人类简史"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 14.99,
+      "currency": "USD",
+      "rating": 4.7,
+      "reviews": 41203,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/sapiens-a-brief-history-of-humankind.jpg"
+    },
+    {
+      "id": "sku-030",
+      "slug": "thinking-fast-and-slow",
+      "category": "books",
+      "title": {
+        "en": "Thinking, Fast and Slow",
+        "zh": "思考，快与慢"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 13.5,
+      "currency": "USD",
+      "rating": 4.6,
+      "reviews": 27021,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/thinking-fast-and-slow.jpg"
+    },
+    {
+      "id": "sku-031",
+      "slug": "clean-code-a-handbook-of-agile-craftsmanship",
+      "category": "books",
+      "title": {
+        "en": "Clean Code A Handbook of Agile Craftsmanship",
+        "zh": "代码整洁之道"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 32,
+      "currency": "USD",
+      "rating": 4.7,
+      "reviews": 5202,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/clean-code-a-handbook-of-agile-craftsmanship.jpg"
+    },
+    {
+      "id": "sku-032",
+      "slug": "deep-work-rules-for-focused-success",
+      "category": "books",
+      "title": {
+        "en": "Deep Work Rules for Focused Success",
+        "zh": "深度工作"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 14,
+      "currency": "USD",
+      "rating": 4.6,
+      "reviews": 17820,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/deep-work-rules-for-focused-success.jpg"
+    },
+    {
+      "id": "sku-033",
+      "slug": "wooden-building-blocks-100-piece-set",
+      "category": "toys-games",
+      "title": {
+        "en": "Wooden Building Blocks 100-Piece Set",
+        "zh": "木质积木 100 件套"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 29.99,
+      "currency": "USD",
+      "rating": 4.7,
+      "reviews": 6210,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/wooden-building-blocks-100-piece-set.jpg"
+    },
+    {
+      "id": "sku-034",
+      "slug": "remote-control-race-car-118",
+      "category": "toys-games",
+      "title": {
+        "en": "Remote Control Race Car 1:18",
+        "zh": "遥控赛车 1:18"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 39.95,
+      "currency": "USD",
+      "rating": 4.4,
+      "reviews": 8120,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/remote-control-race-car-118.jpg"
+    },
+    {
+      "id": "sku-035",
+      "slug": "plush-teddy-bear-18-inch",
+      "category": "toys-games",
+      "title": {
+        "en": "Plush Teddy Bear 18-inch",
+        "zh": "毛绒泰迪熊 18 英寸"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 19.99,
+      "currency": "USD",
+      "rating": 4.8,
+      "reviews": 13201,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/plush-teddy-bear-18-inch.jpg"
+    },
+    {
+      "id": "sku-036",
+      "slug": "board-game-strategy-family-edition",
+      "category": "toys-games",
+      "title": {
+        "en": "Board Game Strategy Family Edition",
+        "zh": "策略类家庭桌游"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 34.99,
+      "currency": "USD",
+      "rating": 4.6,
+      "reviews": 7402,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/board-game-strategy-family-edition.jpg"
+    },
+    {
+      "id": "sku-037",
+      "slug": "educational-stem-robot-kit",
+      "category": "toys-games",
+      "title": {
+        "en": "Educational STEM Robot Kit",
+        "zh": "STEM 教育机器人套装"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 59,
+      "currency": "USD",
+      "rating": 4.5,
+      "reviews": 3120,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/educational-stem-robot-kit.jpg"
+    },
+    {
+      "id": "sku-038",
+      "slug": "plastic-race-track-loop-240-piece",
+      "category": "toys-games",
+      "title": {
+        "en": "Plastic Race Track Loop 240-Piece",
+        "zh": "塑料轨道车 240 件"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 44.99,
+      "currency": "USD",
+      "rating": 4.5,
+      "reviews": 2901,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/plastic-race-track-loop-240-piece.jpg"
+    },
+    {
+      "id": "sku-039",
+      "slug": "1000-piece-jigsaw-puzzle-landscape",
+      "category": "toys-games",
+      "title": {
+        "en": "1000-Piece Jigsaw Puzzle Landscape",
+        "zh": "1000 片风景拼图"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 16.99,
+      "currency": "USD",
+      "rating": 4.7,
+      "reviews": 9821,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/1000-piece-jigsaw-puzzle-landscape.jpg"
+    },
+    {
+      "id": "sku-040",
+      "slug": "magnetic-tile-building-set-64-piece",
+      "category": "toys-games",
+      "title": {
+        "en": "Magnetic Tile Building Set 64-Piece",
+        "zh": "磁力片积木 64 件"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 49.99,
+      "currency": "USD",
+      "rating": 4.8,
+      "reviews": 5602,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/magnetic-tile-building-set-64-piece.jpg"
+    },
+    {
+      "id": "sku-041",
+      "slug": "hyaluronic-acid-face-serum-30ml",
+      "category": "beauty",
+      "title": {
+        "en": "Hyaluronic Acid Face Serum 30ml",
+        "zh": "玻尿酸面部精华 30ml"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 18,
+      "currency": "USD",
+      "rating": 4.5,
+      "reviews": 21030,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/hyaluronic-acid-face-serum-30ml.jpg"
+    },
+    {
+      "id": "sku-042",
+      "slug": "vitamin-c-brightening-moisturizer",
+      "category": "beauty",
+      "title": {
+        "en": "Vitamin C Brightening Moisturizer",
+        "zh": "维生素 C 提亮面霜"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 22.5,
+      "currency": "USD",
+      "rating": 4.4,
+      "reviews": 8920,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/vitamin-c-brightening-moisturizer.jpg"
+    },
+    {
+      "id": "sku-043",
+      "slug": "argan-oil-hair-repair-mask",
+      "category": "beauty",
+      "title": {
+        "en": "Argan Oil Hair Repair Mask",
+        "zh": "摩洛哥坚果油修复发膜"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 14.99,
+      "currency": "USD",
+      "rating": 4.6,
+      "reviews": 6701,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/argan-oil-hair-repair-mask.jpg"
+    },
+    {
+      "id": "sku-044",
+      "slug": "electric-toothbrush-sonic",
+      "category": "beauty",
+      "title": {
+        "en": "Electric Toothbrush Sonic",
+        "zh": "声波电动牙刷"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 49,
+      "currency": "USD",
+      "rating": 4.5,
+      "reviews": 14210,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/electric-toothbrush-sonic.jpg"
+    },
+    {
+      "id": "sku-045",
+      "slug": "cordless-hair-trimmer-rechargeable",
+      "category": "beauty",
+      "title": {
+        "en": "Cordless Hair Trimmer Rechargeable",
+        "zh": "充电式无线理发器"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 29.99,
+      "currency": "USD",
+      "rating": 4.4,
+      "reviews": 9120,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/cordless-hair-trimmer-rechargeable.jpg"
+    },
+    {
+      "id": "sku-046",
+      "slug": "daily-mineral-sunscreen-spf-50",
+      "category": "beauty",
+      "title": {
+        "en": "Daily Mineral Sunscreen SPF 50",
+        "zh": "日常物理防晒霜 SPF 50"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 16.5,
+      "currency": "USD",
+      "rating": 4.5,
+      "reviews": 12821,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/daily-mineral-sunscreen-spf-50.jpg"
+    },
+    {
+      "id": "sku-047",
+      "slug": "matte-liquid-lipstick-4-color-set",
+      "category": "beauty",
+      "title": {
+        "en": "Matte Liquid Lipstick 4-Color Set",
+        "zh": "哑光唇釉四色套装"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 19.99,
+      "currency": "USD",
+      "rating": 4.3,
+      "reviews": 3501,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/matte-liquid-lipstick-4-color-set.jpg"
+    },
+    {
+      "id": "sku-048",
+      "slug": "bamboo-charcoal-facial-mask-10-pack",
+      "category": "beauty",
+      "title": {
+        "en": "Bamboo Charcoal Facial Mask 10-Pack",
+        "zh": "竹炭面膜 10 片装"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 12,
+      "currency": "USD",
+      "rating": 4.4,
+      "reviews": 5410,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/bamboo-charcoal-facial-mask-10-pack.jpg"
+    },
+    {
+      "id": "sku-049",
+      "slug": "yoga-mat-non-slip-6mm-eco-friendly",
+      "category": "sports-outdoors",
+      "title": {
+        "en": "Yoga Mat Non-Slip 6mm Eco-Friendly",
+        "zh": "瑜伽垫 6mm 防滑环保"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 24.99,
+      "currency": "USD",
+      "rating": 4.6,
+      "reviews": 18120,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/yoga-mat-non-slip-6mm-eco-friendly.jpg"
+    },
+    {
+      "id": "sku-050",
+      "slug": "adjustable-dumbbells-25-lb-pair",
+      "category": "sports-outdoors",
+      "title": {
+        "en": "Adjustable Dumbbells 25 lb Pair",
+        "zh": "可调节哑铃 25 磅 一对"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 129,
+      "currency": "USD",
+      "rating": 4.5,
+      "reviews": 4202,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/adjustable-dumbbells-25-lb-pair.jpg"
+    },
+    {
+      "id": "sku-051",
+      "slug": "insulated-water-bottle-32-oz",
+      "category": "sports-outdoors",
+      "title": {
+        "en": "Insulated Water Bottle 32 oz",
+        "zh": "保温水壶 32 盎司"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 19.99,
+      "currency": "USD",
+      "rating": 4.7,
+      "reviews": 38201,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/insulated-water-bottle-32-oz.jpg"
+    },
+    {
+      "id": "sku-052",
+      "slug": "camping-tent-4-person-waterproof",
+      "category": "sports-outdoors",
+      "title": {
+        "en": "Camping Tent 4-Person Waterproof",
+        "zh": "4 人防水露营帐篷"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 89,
+      "currency": "USD",
+      "rating": 4.4,
+      "reviews": 5610,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/camping-tent-4-person-waterproof.jpg"
+    },
+    {
+      "id": "sku-053",
+      "slug": "hiking-backpack-40l-multi-day",
+      "category": "sports-outdoors",
+      "title": {
+        "en": "Hiking Backpack 40L Multi-Day",
+        "zh": "登山背包 40L 多日装"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 64.99,
+      "currency": "USD",
+      "rating": 4.5,
+      "reviews": 8210,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/hiking-backpack-40l-multi-day.jpg"
+    },
+    {
+      "id": "sku-054",
+      "slug": "resistance-bands-set-5-level",
+      "category": "sports-outdoors",
+      "title": {
+        "en": "Resistance Bands Set 5-Level",
+        "zh": "弹力带 5 阻力套装"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 14.99,
+      "currency": "USD",
+      "rating": 4.5,
+      "reviews": 22011,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/resistance-bands-set-5-level.jpg"
+    },
+    {
+      "id": "sku-055",
+      "slug": "cycling-helmet-adult-adjustable",
+      "category": "sports-outdoors",
+      "title": {
+        "en": "Cycling Helmet Adult Adjustable",
+        "zh": "成人可调骑行头盔"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 39.99,
+      "currency": "USD",
+      "rating": 4.4,
+      "reviews": 3520,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/cycling-helmet-adult-adjustable.jpg"
+    },
+    {
+      "id": "sku-056",
+      "slug": "running-shoes-trail-cushioned",
+      "category": "sports-outdoors",
+      "title": {
+        "en": "Running Shoes Trail Cushioned",
+        "zh": "越野缓震跑步鞋"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 79,
+      "currency": "USD",
+      "rating": 4.4,
+      "reviews": 6810,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/running-shoes-trail-cushioned.jpg"
+    },
+    {
+      "id": "sku-057",
+      "slug": "organic-whole-bean-coffee-2-lb",
+      "category": "grocery",
+      "title": {
+        "en": "Organic Whole Bean Coffee 2 lb",
+        "zh": "有机咖啡豆 2 磅"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 21.99,
+      "currency": "USD",
+      "rating": 4.7,
+      "reviews": 9201,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/organic-whole-bean-coffee-2-lb.jpg"
+    },
+    {
+      "id": "sku-058",
+      "slug": "extra-virgin-olive-oil-1l",
+      "category": "grocery",
+      "title": {
+        "en": "Extra Virgin Olive Oil 1L",
+        "zh": "特级初榨橄榄油 1L"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 17.5,
+      "currency": "USD",
+      "rating": 4.6,
+      "reviews": 4810,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/extra-virgin-olive-oil-1l.jpg"
+    },
+    {
+      "id": "sku-059",
+      "slug": "premium-green-tea-loose-leaf-8-oz",
+      "category": "grocery",
+      "title": {
+        "en": "Premium Green Tea Loose Leaf 8 oz",
+        "zh": "高品质散叶绿茶 8 盎司"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 14.99,
+      "currency": "USD",
+      "rating": 4.5,
+      "reviews": 3210,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/premium-green-tea-loose-leaf-8-oz.jpg"
+    },
+    {
+      "id": "sku-060",
+      "slug": "manuka-honey-500g-raw",
+      "category": "grocery",
+      "title": {
+        "en": "Manuka Honey 500g Raw",
+        "zh": "麦卢卡蜂蜜 500g 原蜜"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 29.99,
+      "currency": "USD",
+      "rating": 4.7,
+      "reviews": 5210,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/manuka-honey-500g-raw.jpg"
+    },
+    {
+      "id": "sku-061",
+      "slug": "plant-protein-powder-vanilla-2-lb",
+      "category": "grocery",
+      "title": {
+        "en": "Plant Protein Powder Vanilla 2 lb",
+        "zh": "植物蛋白粉 香草味 2 磅"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 36.99,
+      "currency": "USD",
+      "rating": 4.4,
+      "reviews": 7102,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/plant-protein-powder-vanilla-2-lb.jpg"
+    },
+    {
+      "id": "sku-062",
+      "slug": "mixed-nuts-assorted-32-oz",
+      "category": "grocery",
+      "title": {
+        "en": "Mixed Nuts Assorted 32 oz",
+        "zh": "什锦坚果 32 盎司"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 22,
+      "currency": "USD",
+      "rating": 4.6,
+      "reviews": 11502,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/mixed-nuts-assorted-32-oz.jpg"
+    },
+    {
+      "id": "sku-063",
+      "slug": "dark-chocolate-72-cacao-12-pack",
+      "category": "grocery",
+      "title": {
+        "en": "Dark Chocolate 72% Cacao 12-Pack",
+        "zh": "72% 黑巧克力 12 块装"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 19.99,
+      "currency": "USD",
+      "rating": 4.5,
+      "reviews": 6320,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/dark-chocolate-72-cacao-12-pack.jpg"
+    },
+    {
+      "id": "sku-064",
+      "slug": "greek-yogurt-variety-pack-8-cup",
+      "category": "grocery",
+      "title": {
+        "en": "Greek Yogurt Variety Pack 8-Cup",
+        "zh": "希腊酸奶混合装 8 杯"
+      },
+      "brand": {
+        "en": "DemoBrand",
+        "zh": "Demo 品牌"
+      },
+      "price": 11.99,
+      "currency": "USD",
+      "rating": 4.5,
+      "reviews": 2810,
+      "in_stock": true,
+      "bullets": {
+        "en": [
+          "Premium materials carefully selected for everyday durability and a refined feel in hand.",
+          "Designed with attention to detail so every interaction stays smooth and reliable.",
+          "Compatible with most modern setups; works out of the box with no extra configuration.",
+          "Backed by a 1-year limited warranty and friendly customer support.",
+          "Independently tested against industry standards for safety and consistent performance."
+        ],
+        "zh": [
+          "选用优质材料，兼顾日常耐用与精致手感。",
+          "细节处经过精心打磨，每一次使用都顺畅可靠。",
+          "兼容主流场景，开箱即用，无需额外配置。",
+          "提供 1 年有限保修与友好的客户支持。",
+          "通过行业标准独立测试，确保安全与稳定的表现。"
+        ]
+      },
+      "review_items": [
+        {
+          "author_en": "Daniel R.",
+          "author_zh": "陈先生",
+          "title_en": "Exactly as described",
+          "title_zh": "与描述完全一致",
+          "body_en": "Quality is even better than the pictures. Shipping was fast and the packaging was solid. Would buy again.",
+          "body_zh": "实物比图片还要好，发货速度快，包装结实。会再次购买。",
+          "rating": 5,
+          "date": "Reviewed in the United States on January 14, 2026"
+        },
+        {
+          "author_en": "Maria S.",
+          "author_zh": "李女士",
+          "title_en": "Great value for money",
+          "title_zh": "物超所值",
+          "body_en": "Was hesitant given the price but ended up very impressed. Has held up well over two months of daily use.",
+          "body_zh": "看价格本来有点犹豫，最后非常满意。两个月日常使用下来依然可靠。",
+          "rating": 4,
+          "date": "Reviewed in the United Kingdom on December 28, 2025"
+        },
+        {
+          "author_en": "Kenji T.",
+          "author_zh": "王同学",
+          "title_en": "Solid build, minor nitpicks",
+          "title_zh": "整体扎实，有小瑕疵",
+          "body_en": "Build quality is great. Only complaint is the manual is light on detail. Otherwise a recommended pick.",
+          "body_zh": "做工不错，唯一缺点是说明书略简单。其他方面值得推荐。",
+          "rating": 4,
+          "date": "Reviewed in Japan on November 19, 2025"
+        },
+        {
+          "author_en": "Aisha N.",
+          "author_zh": "赵先生",
+          "title_en": "Met my expectations",
+          "title_zh": "符合预期",
+          "body_en": "Does what it says on the box. Nothing flashy, everything functional. Good for the asking price.",
+          "body_zh": "和描述一致，没有花哨设计但很实用，相对于价格来说很值得。",
+          "rating": 5,
+          "date": "Reviewed in Canada on October 03, 2025"
+        }
+      ],
+      "image": "assets/images/greek-yogurt-variety-pack-8-cup.jpg"
+    }
+  ]
+}

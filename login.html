@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" data-root="./">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sign in — Demo Store</title>
+<link rel="stylesheet" href="assets/css/reset.css" />
+<link rel="stylesheet" href="assets/css/tokens.css" />
+<link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
+<div class="page-shell">
+  <div id="site-header"></div>
+
+  <main class="page-main">
+    <div class="svc-down-wrap">
+      <div class="svc-down-card">
+        <div class="nav-logo"><span class="logo-mark">demo</span>.store</div>
+
+        <div class="alert-bar">
+          <strong data-i18n="svc.alert.title">There was a problem</strong>
+          <span data-i18n="svc.alert.body">Our sign-in, ordering, and seller services are temporarily offline for maintenance.</span>
+        </div>
+
+        <h1 data-i18n="svc.title">Service temporarily unavailable</h1>
+        <p data-i18n="svc.desc">We can't process this request right now. Please try again later.</p>
+
+        <a class="btn btn-cart btn-block" href="index.html" data-i18n="common.back_home">Back to Home</a>
+
+        <p style="margin-top:18px;font-size:12px;color:var(--text-secondary)">
+          <span data-i18n="svc.persist">If the issue persists,</span>
+          <a href="contact.html" data-i18n="svc.contact">contact our support team.</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+</div>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/service-unavailable.js"></script>
+<script src="assets/js/components.js"></script>
+<script>
+  SE.boot(function () {});
+</script>
+</body>
+</html>

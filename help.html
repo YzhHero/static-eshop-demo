@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" data-root="./">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Help Center — Demo Store</title>
+<link rel="stylesheet" href="assets/css/reset.css" />
+<link rel="stylesheet" href="assets/css/tokens.css" />
+<link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
+<div class="page-shell">
+  <div id="site-header"></div>
+
+  <main class="page-main">
+    <div class="container">
+      <nav class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="sep">›</span>
+        <span class="current" data-i18n="page.help">Help Center</span>
+      </nav>
+
+      <article class="static-page">
+        <h1 data-i18n="page.help">Help Center</h1>
+        <p class="updated"><span data-i18n="common.last_updated">Last updated:</span> January 02, 2026</p>
+
+        <p>Find quick answers to the most common questions. If you can't find what you're looking for here, please <a href="contact.html">contact us</a>.</p>
+
+        <details class="faq-item" open>
+          <summary>Where is my order?</summary>
+          <p>Sign in to your account and go to <em>Returns &amp; Orders</em> to see the latest status of every order. Once your shipment leaves our warehouse, you will receive an email with a tracking link from the carrier.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>How long does delivery take?</summary>
+          <p>Standard domestic delivery in the United States takes 3–5 business days. International delivery typically takes 7–21 business days depending on destination and customs processing. See our <a href="shipping.html">Shipping Rates &amp; Policies</a> for a detailed table.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Can I change or cancel my order?</summary>
+          <p>You can modify or cancel orders that have not yet entered the shipping process. Go to <em>Returns &amp; Orders</em>, open the order, and select <em>Cancel items</em>. Once an order ships we are unable to cancel it, but you can return it for a refund after delivery.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>How do I return an item?</summary>
+          <p>Most items can be returned within 30 days of delivery. Please review our <a href="returns.html">Returns &amp; Replacements</a> policy and start a return from <em>Returns &amp; Orders</em>.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>How do I track a refund?</summary>
+          <p>Once we receive and inspect your returned item, we refund your original payment method. Most refunds appear within 3–5 business days. For bank transfers, allow up to 10 business days.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Will I pay customs duties on international orders?</summary>
+          <p>International shipments may be subject to import duties, taxes, and fees imposed by the destination country. These charges are not included in the merchandise total or shipping cost and are the responsibility of the recipient.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Is my payment information secure?</summary>
+          <p>Yes. We use industry-standard TLS encryption for all data in transit and tokenization for stored payment credentials. We never share your full card details with sellers or third parties.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>What payment methods do you accept?</summary>
+          <p>We accept major credit and debit cards (Visa, Mastercard, American Express, Discover), digital wallets, and Demo Store gift cards. Available payment methods vary by country.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>How do I contact customer service?</summary>
+          <p>Customer service is available 24/7. You can reach us through the <a href="contact.html">Contact Us</a> page by email or phone.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Why am I seeing "service temporarily unavailable"?</summary>
+          <p>From time to time, our sign-in, ordering, and seller services may be offline for maintenance or due to upstream incidents. We typically restore service within a few hours; please try again later.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>How do I report a problem with a product or seller?</summary>
+          <p>From the order detail page, choose <em>Get product support</em>. You can also report counterfeit, prohibited, or unsafe products from the product detail page using the <em>Report an issue</em> link.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Do you ship to PO boxes or military addresses?</summary>
+          <p>We ship to most PO boxes within the United States and to APO / FPO / DPO military addresses for eligible items. Some heavy or oversized items may not be available to military addresses.</p>
+        </details>
+      </article>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+</div>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/service-unavailable.js"></script>
+<script src="assets/js/components.js"></script>
+<script>SE.boot(function(){});</script>
+</body>
+</html>

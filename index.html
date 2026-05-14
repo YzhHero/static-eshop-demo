@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" data-root="./">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Demo Store — Online Shopping for Electronics, Apparel, Computers, Books, DVDs &amp; more</title>
+<meta name="description" content="Online shopping from the earth's biggest selection of books, magazines, music, DVDs, electronics, computers, software, apparel, accessories, shoes, jewelry, tools &amp; hardware, housewares, furniture, sporting goods, beauty &amp; personal care, groceries &amp; just about anything else." />
+<link rel="stylesheet" href="assets/css/reset.css" />
+<link rel="stylesheet" href="assets/css/tokens.css" />
+<link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
+<div class="page-shell">
+  <div id="site-header"></div>
+
+  <main class="page-main">
+    <div class="container">
+      <section class="hero">
+        <div class="hero-copy">
+          <h2 data-i18n="home.hero.title">Big values, all year long</h2>
+          <p data-i18n="home.hero.desc">Discover fresh deals across every department.</p>
+        </div>
+      </section>
+
+      <section class="cat-quick-grid" id="home-quick"></section>
+
+      <h2 class="section-title" data-i18n="home.section.recommended">Recommended for you</h2>
+      <div id="home-reco"></div>
+
+      <h2 class="section-title" data-i18n="home.section.also_bought">Customers also bought</h2>
+      <div id="home-also"></div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+</div>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/service-unavailable.js"></script>
+<script src="assets/js/components.js"></script>
+<script>
+  SE.boot(function () { SE.renderHome(); });
+</script>
+</body>
+</html>
